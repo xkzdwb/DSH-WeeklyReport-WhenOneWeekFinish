@@ -1,0 +1,6 @@
+# dsh-weekly-report — DSH 每周邮件周报：每周固定时刻把这一周的 token 用量与工作汇总发到指定邮箱。零依赖
+# 这个文件由 dsh-market-sync 自动补：市场收录要求根目录有 cordis 标记。
+- insert:
+    - id: weekly-report
+      name: 'dsh-weekly-report'
+      config: {}
